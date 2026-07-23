@@ -132,7 +132,6 @@ JWT_SECRET=replace_with_a_long_random_secret
 PORT=3000
 ```
 
-Do not upload the `.env` file to GitHub.
 
 ### 4. Prepare the MySQL database
 
@@ -190,7 +189,7 @@ The seed script creates the following test accounts:
 | Volunteer | `volunteer@example.com` | `password` |
 | Administrator | `admin@example.com` | `password` |
 
-These accounts are for demonstration and testing only. Passwords should be changed before any real deployment.
+These accounts are for demonstration and testing only.
 
 ## Testing the Offline Functionality
 
@@ -216,61 +215,3 @@ The service worker and cached application files can be inspected under:
 Developer Tools → Application → Service Workers
 ```
 
-## Automated Tests
-
-Start MySQL and run the application before running the test scripts.
-
-```bash
-npm run dev
-```
-
-In a separate terminal, run:
-
-```bash
-node tests/api-functional-tests.js
-node tests/performance-tests.js
-node tests/db-security-check.js
-```
-
-Generated test results are stored in:
-
-```text
-tests/output
-```
-
-Browser-specific offline, IndexedDB, accessibility and usability checks are documented in:
-
-```text
-tests/manual-test-checklist.md
-```
-
-## Security Features
-
-The prototype includes:
-
-- Password hashing with bcrypt
-- JWT authentication
-- Role-based authorisation
-- Parameterised MySQL queries
-- Security headers using Helmet
-- Environment variables for sensitive configuration
-- Audit records for important actions
-
-This is an academic prototype and should undergo additional security, privacy and deployment testing before being used with real participant data.
-
-## Limitations
-
-- The application is an academic prototype rather than a production DofE system.
-- Demonstration data is synthetic and should not be replaced with real personal information in a public repository.
-- Offline behaviour depends on browser support for service workers and IndexedDB.
-- A complete production deployment would require further security, backup, privacy and scalability controls.
-
-## Author
-
-**Sifat Bin Ahmed**  
-MSc Software Engineering  
-University of Salford
-
-## Academic Purpose
-
-This repository was created for academic assessment as part of an MSc final project. It demonstrates the design and implementation of an offline-first web application for DofE-related activities.
