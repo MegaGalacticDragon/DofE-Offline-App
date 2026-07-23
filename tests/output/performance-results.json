@@ -1,0 +1,156 @@
+{
+  "generatedAt": "2026-07-16T10:46:34.534Z",
+  "baseUrl": "http://localhost:3000",
+  "note": "Localhost timings only. Offline/cached browser timings require the manual checklist.",
+  "measurements": [
+    {
+      "name": "Dashboard HTML GET",
+      "runs": [
+        6.44,
+        2.56,
+        1.82,
+        1.85,
+        2.1
+      ],
+      "medianMs": 2.1,
+      "averageMs": 2.95,
+      "minMs": 1.82,
+      "maxMs": 6.44,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "name": "Participants API GET",
+      "runs": [
+        3.19,
+        2.11,
+        2.85,
+        1.72,
+        1.58
+      ],
+      "medianMs": 2.11,
+      "averageMs": 2.29,
+      "minMs": 1.58,
+      "maxMs": 3.19,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "name": "Readiness API GET",
+      "runs": [
+        2.69,
+        2,
+        1.96,
+        1.74,
+        1.49
+      ],
+      "medianMs": 1.96,
+      "averageMs": 1.98,
+      "minMs": 1.49,
+      "maxMs": 2.69,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "name": "Conflicts API GET",
+      "runs": [
+        3.28,
+        1.78,
+        1.33,
+        1.41,
+        1.54
+      ],
+      "medianMs": 1.54,
+      "averageMs": 1.87,
+      "minMs": 1.33,
+      "maxMs": 3.28,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "name": "Audit logs API GET",
+      "runs": [
+        2.56,
+        1.5,
+        1.47,
+        1.81,
+        1.44
+      ],
+      "medianMs": 1.5,
+      "averageMs": 1.76,
+      "minMs": 1.44,
+      "maxMs": 2.56,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "name": "Online attendance POST",
+      "runs": [
+        5.7,
+        3.23,
+        3.17,
+        3.11,
+        2.86
+      ],
+      "medianMs": 3.17,
+      "averageMs": 3.61,
+      "minMs": 2.86,
+      "maxMs": 5.7,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  ],
+  "syncResults": [
+    {
+      "queueSize": 1,
+      "status": 200,
+      "durationMs": 3.69,
+      "synced": 1,
+      "conflicts": 0
+    },
+    {
+      "queueSize": 10,
+      "status": 200,
+      "durationMs": 21.8,
+      "synced": 10,
+      "conflicts": 0
+    },
+    {
+      "queueSize": 50,
+      "status": 200,
+      "durationMs": 106.54,
+      "synced": 50,
+      "conflicts": 0
+    }
+  ]
+}

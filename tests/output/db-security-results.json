@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-07-16T10:46:49.427Z",
+  "usersChecked": 4,
+  "allHashesPresent": true,
+  "allLookLikeBcrypt": true,
+  "noPlaintextPasswords": true,
+  "checks": [
+    {
+      "id": 1,
+      "email": "manager@example.com",
+      "role": "manager",
+      "hashPresent": true,
+      "looksLikeBcrypt": true,
+      "plaintextPasswordDetected": false
+    },
+    {
+      "id": 2,
+      "email": "volunteer@example.com",
+      "role": "volunteer",
+      "hashPresent": true,
+      "looksLikeBcrypt": true,
+      "plaintextPasswordDetected": false
+    },
+    {
+      "id": 3,
+      "email": "admin@example.com",
+      "role": "admin",
+      "hashPresent": true,
+      "looksLikeBcrypt": true,
+      "plaintextPasswordDetected": false
+    },
+    {
+      "id": 4,
+      "email": "autotest-1784198781259@example.com",
+      "role": "volunteer",
+      "hashPresent": true,
+      "looksLikeBcrypt": true,
+      "plaintextPasswordDetected": false
+    }
+  ],
+  "tableCounts": {
+    "users": 4,
+    "participants": 2,
+    "attendance": 71,
+    "incidents": 2,
+    "readiness": 2,
+    "conflicts": 3,
+    "audit_logs": 87
+  }
+}

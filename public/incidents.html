@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DofE Incident Reporting</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Incident Reporting</h1>
+
+        <p id="offlineMessage" class="offline-warning">
+            You are currently offline. Incident reports will be saved locally and synced later.
+        </p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="incidents.html">Incidents</a>
+            <a href="readiness.html">Readiness</a>
+            <a href="conflicts.html" class="manager-only">Conflicts</a>
+            <a href="users.html" class="admin-only">Users</a>
+            <a href="index.html" onclick="logout()">Logout</a>
+        </nav>
+
+        <section class="card">
+            <h2>Create Incident Report</h2>
+
+            <form id="incidentForm">
+                <label for="participantId">Participant</label>
+                <select id="participantId" required>
+                    <option value="1">Alex Morgan - Silver</option>
+                    <option value="2">Sam Taylor - Gold</option>
+                </select>
+
+                <label for="title">Incident title</label>
+                <input type="text" id="title" placeholder="e.g. Minor fall during navigation training" required>
+
+                <label for="description">Incident description</label>
+                <textarea id="description"
+                    placeholder="Describe what happened, where it happened, and what action was taken."
+                    required></textarea>
+
+                <label for="followUpRequired">Follow-up required?</label>
+                <select id="followUpRequired" required>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+
+                <button type="submit">Save Incident Report</button>
+            </form>
+
+            <p id="incidentMessage"></p>
+        </section>
+    </main>
+
+    <script src="offline-db.js"></script>
+    <script src="sync.js"></script>
+    <script src="app.js"></script>
+    <script src="incidents.js"></script>
+</body>
+
+</html>

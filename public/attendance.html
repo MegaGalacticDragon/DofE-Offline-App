@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DofE Attendance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Attendance Tracking</h1>
+
+        <p id="offlineMessage" class="offline-warning">
+            You are currently offline. Attendance will be saved locally and synced later.
+        </p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="incidents.html">Incidents</a>
+            <a href="readiness.html">Readiness</a>
+            <a href="conflicts.html" class="manager-only">Conflicts</a>
+            <a href="users.html" class="admin-only">Users</a>
+            <a href="index.html" onclick="logout()">Logout</a>
+        </nav>
+
+        <section class="card">
+            <h2>Record Attendance</h2>
+
+            <form id="attendanceForm">
+                <label for="sessionName">Session name</label>
+                <input type="text" id="sessionName" placeholder="e.g. Navigation Training" required>
+
+                <label for="participantId">Participant</label>
+                <select id="participantId" required>
+                    <option value="1">Alex Morgan - Silver</option>
+                    <option value="2">Sam Taylor - Gold</option>
+                </select>
+
+                <label for="status">Attendance status</label>
+                <select id="status" required>
+                    <option value="Present">Present</option>
+                    <option value="Absent">Absent</option>
+                    <option value="Late">Late</option>
+                </select>
+
+                <button type="submit">Save Attendance</button>
+            </form>
+
+            <p id="attendanceMessage"></p>
+        </section>
+    </main>
+
+    <script src="offline-db.js"></script>
+    <script src="sync.js"></script>
+    <script src="app.js"></script>
+    <script src="attendance.js"></script>
+</body>
+
+</html>

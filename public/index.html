@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DofE Offline App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>DofE Programme Management</h1>
+        <p>Offline-first attendance, readiness and incident tracking.</p>
+
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="message"></p>
+
+        <div class="hint">
+            <p><strong>Demo login:</strong></p>
+            <p>manager@example.com / password</p>
+            <p>volunteer@example.com / password</p>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

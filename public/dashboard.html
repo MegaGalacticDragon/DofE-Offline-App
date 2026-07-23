@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DofE Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>DofE Dashboard</h1>
+
+        <p id="offlineMessage" class="offline-warning">
+            You are currently offline. Some records can still be saved and synced later.
+        </p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="incidents.html">Incidents</a>
+            <a href="readiness.html">Readiness</a>
+            <a href="conflicts.html" class="manager-only">Conflicts</a>
+            <a href="users.html" class="admin-only">Users</a>
+            <a href="index.html" onclick="logout()">Logout</a>
+        </nav>
+
+        <section class="card">
+            <h2>Logged in user</h2>
+            <p id="userInfo"></p>
+        </section>
+
+        <section class="card">
+            <h2>System Overview</h2>
+
+            <p>
+                <strong>Connection status:</strong>
+                <span id="connectionStatusBadge" class="status-badge">Checking...</span>
+            </p>
+
+            <p><strong>Total participants:</strong> <span id="participantCount">0</span></p>
+            <p><strong>Pending offline records:</strong> <span id="pendingSyncCount">0</span></p>
+            <p><strong>Open conflicts:</strong> <span id="conflictCount">0</span></p>
+        </section>
+
+        <section>
+            <h2>Participants</h2>
+            <div id="participants"></div>
+        </section>
+
+        <section class="card">
+            <h2>Expedition Readiness Risk Summary</h2>
+            <p>
+                This highlights participants who still have incomplete expedition readiness tasks.
+            </p>
+            <div id="readinessRiskSummary"></div>
+        </section>
+
+        <section id="auditSection">
+            <h2>Audit Log</h2>
+            <p>This shows key actions recorded by the system.</p>
+            <div id="auditLogs"></div>
+        </section>
+    </main>
+
+    <script src="offline-db.js"></script>
+    <script src="sync.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

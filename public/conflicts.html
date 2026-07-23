@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DofE Conflict Review</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Conflict Review</h1>
+
+        <p id="offlineMessage" class="offline-warning">
+            You are currently offline. Conflict review requires internet access.
+        </p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="incidents.html">Incidents</a>
+            <a href="readiness.html">Readiness</a>
+            <a href="conflicts.html" class="manager-only">Conflicts</a>
+            <a href="users.html" class="admin-only">Users</a>
+            <a href="index.html" onclick="logout()">Logout</a>
+        </nav>
+
+        <section>
+            <h2>Detected Conflicts</h2>
+            <p>
+                These are records where an offline update conflicted with an existing server-side record.
+            </p>
+
+            <div id="conflictList"></div>
+        </section>
+    </main>
+
+    <script src="offline-db.js"></script>
+    <script src="sync.js"></script>
+    <script src="app.js"></script>
+    <script src="conflicts.js"></script>
+</body>
+
+</html>

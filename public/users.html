@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>User Management</h1>
+
+        <p id="offlineMessage" class="offline-warning">
+            You are currently offline. User management requires internet access.
+        </p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="incidents.html">Incidents</a>
+            <a href="readiness.html">Readiness</a>
+            <a href="conflicts.html" class="manager-only">Conflicts</a>
+            <a href="users.html" class="admin-only">Users</a>
+            <a href="index.html" onclick="logout()">Logout</a>
+        </nav>
+
+        <section class="card">
+            <h2>Create New User</h2>
+
+            <form id="userForm">
+                <label for="name">Full name</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="password">Temporary password</label>
+                <input type="password" id="password" required>
+
+                <label for="role">Role</label>
+                <select id="role" required>
+                    <option value="volunteer">Volunteer</option>
+                    <option value="manager">Manager</option>
+                    <option value="admin">Admin</option>
+                </select>
+
+                <button type="submit">Create User</button>
+            </form>
+
+            <p id="userMessage"></p>
+        </section>
+
+        <section>
+            <h2>Existing Users</h2>
+            <div id="usersList"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+    <script src="users.js"></script>
+</body>
+
+</html>

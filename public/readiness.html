@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DofE Expedition Readiness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Expedition Readiness</h1>
+
+        <p id="offlineMessage" class="offline-warning">
+            You are currently offline. Readiness records can be viewed after they have loaded once.
+        </p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="incidents.html">Incidents</a>
+            <a href="readiness.html">Readiness</a>
+            <a href="conflicts.html" class="manager-only">Conflicts</a>
+            <a href="users.html" class="admin-only">Users</a>
+            <a href="index.html" onclick="logout()">Logout</a>
+        </nav>
+
+        <section>
+            <h2>Readiness Checklist</h2>
+            <p>
+                This page tracks practical expedition preparation tasks such as kit checks,
+                navigation training, route planning, emergency contact checks and consent status.
+            </p>
+
+            <div id="readinessList"></div>
+        </section>
+    </main>
+
+    <script src="offline-db.js"></script>
+    <script src="sync.js"></script>
+    <script src="app.js"></script>
+    <script src="readiness.js"></script>
+</body>
+
+</html>

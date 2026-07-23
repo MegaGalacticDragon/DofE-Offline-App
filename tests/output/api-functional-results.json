@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-07-21T23:16:04.908Z",
+  "baseUrl": "http://localhost:3000",
+  "total": 23,
+  "passed": 23,
+  "failed": 0,
+  "passRatePercent": 100,
+  "results": [
+    {
+      "id": "ST01",
+      "test": "Valid Manager login",
+      "expected": "200 with JWT",
+      "actual": "200",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST01B",
+      "test": "Valid Volunteer login",
+      "expected": "200 with JWT",
+      "actual": "200",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST01C",
+      "test": "Valid Admin login",
+      "expected": "200 with JWT",
+      "actual": "200",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST02",
+      "test": "Invalid password rejected",
+      "expected": "401",
+      "actual": "401",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST03",
+      "test": "Unknown email rejected",
+      "expected": "401",
+      "actual": "401",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT03",
+      "test": "Participants retrieved",
+      "expected": "200 and non-empty array",
+      "actual": "200; count=2",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT04",
+      "test": "Online attendance created",
+      "expected": "200/201 with ID",
+      "actual": "200; id=73",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT05",
+      "test": "Online incident created",
+      "expected": "200/201 with ID",
+      "actual": "200; id=3",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT06A",
+      "test": "Readiness retrieved",
+      "expected": "200 and non-empty array",
+      "actual": "200; count=2",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT06B",
+      "test": "Readiness updated",
+      "expected": "200",
+      "actual": "200",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ID04",
+      "test": "Identical attendance handled without conflict",
+      "expected": "0 conflicts and local ID handled",
+      "actual": "{\"synced\":[1784675764825],\"conflicts\":[]}",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT12",
+      "test": "Different attendance creates conflict",
+      "expected": "Matching conflict returned",
+      "actual": "{\"synced\":[],\"conflicts\":[{\"id\":5,\"localId\":1784675764925,\"type\":\"attendance\",\"participantId\":1,\"sessionName\":\"AUTOTEST_CONFLICT_1784675764725\",\"offlineStatus\":\"Absent\",\"serverStatus\":\"Present\",\"createdBy\":\"manager@example.com\"}]}",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT12B",
+      "test": "Conflict visible to Manager",
+      "expected": "Matching conflict in list",
+      "actual": "id=5",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT13",
+      "test": "Manager resolves conflict",
+      "expected": "200 and Resolved",
+      "actual": "200; Resolved",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST04",
+      "test": "Missing JWT rejected",
+      "expected": "401",
+      "actual": "401",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST05",
+      "test": "Invalid JWT rejected",
+      "expected": "401",
+      "actual": "401",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST06",
+      "test": "Volunteer blocked from conflicts",
+      "expected": "403",
+      "actual": "403",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST07",
+      "test": "Volunteer blocked from audit logs",
+      "expected": "403",
+      "actual": "403",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "ST08",
+      "test": "Manager blocked from user management",
+      "expected": "403",
+      "actual": "403",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT16",
+      "test": "Admin creates user",
+      "expected": "201 with ID and no hash",
+      "actual": "201; id=6",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT17",
+      "test": "Created user can log in",
+      "expected": "200 and volunteer role",
+      "actual": "200; role=volunteer",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "FT18",
+      "test": "Duplicate user email rejected",
+      "expected": "409",
+      "actual": "409",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "id": "AT01",
+      "test": "Required audit actions present",
+      "expected": "All expected actions",
+      "actual": "All present",
+      "pass": true,
+      "evidence": null
+    }
+  ]
+}
